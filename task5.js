@@ -6,7 +6,7 @@ class Hobby {
     }
 
     describe(){
-        console.log("My hobby is " +this.name +". It's an" + this.isIndoor ? "indoor" : "outdoor" + 
+        console.log("My hobby is " +this.name +". It's an " + (this.isIndoor ? "indoor" : "outdoor") + 
     " activity, and I spend "+ this.weeklyHours +" hours per week on it" )
     }
 }
